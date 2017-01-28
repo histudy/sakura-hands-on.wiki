@@ -1,3 +1,30 @@
+ディレクトリ構造
+----------------------------------
+
+本リポジトリのディレクトリ構造の概要は以下の通りです
+
+```
+/
+├ Vagrantfile => Vagrantの設定ファイル
+├ provision/
+│   ├ LAMP.yml => LAMP環境構築用のメイン処理
+│   ├ _secret.yml => Cloudflareの設定情報
+│   ├ group_vars
+│   │   └  all.yml => 共通の変数定義ファイル
+│   ├ host_vars
+│   │   └  default.yml => 各仮想マシン専用の変数定義ファイル
+│   │                      (※利用方法に合わせてこのファイルを編集)
+│   └ roles/
+│        ├ apache/ => Apacheのインストールおよびセットアップ
+│        ├ common/ => 共通処理
+│        ├ mailcatcher/ => MailCatcherのインストールおよびセットアップ
+│        ├ mysql/  => MySQLのインストールおよびセットアップ
+│        ├ php/ => PHPのインストールおよびセットアップ
+│        ├ phpmyadmin/ => phpMyAdminのインストールおよびセットアップ
+│        └ wp-cli/ => WP-CLIのインストール
+└ public/  => Webサーバーのドキュメントルートとして割り当て(※初期値)
+```
+
 
 Windows 10でのセットアップ(例)
 ----------------------------------
