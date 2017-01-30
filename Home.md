@@ -89,3 +89,17 @@ Windows 10でのセットアップ(例)
     * ※なぜかチェックサムが一致しない・・
   * さくらクラウドのAPI情報を環境変数に設定する
     * [環境変数を編集するなら Rapid Environment Editor がオススメ](http://blogs.osdn.jp/2016/04/07/rapidee.html)
+
+
+### こんなときは
+
+* ` TASK [php : install composer] ` で ` FAILED! ` が発生する
+
+gitでクローンした際に改行コードが自動変換されている可能性があります。   
+
+AutoCRLFにinputを設定してから、再度クローンを行ってください。   
+
+` git config --global core.autocrlf input `
+
+
+
