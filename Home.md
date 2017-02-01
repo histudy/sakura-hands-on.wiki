@@ -101,5 +101,8 @@ AutoCRLFにinputを設定してから、再度クローンを行ってくださ�
 
 ` git config --global core.autocrlf input `
 
+* ` Waiting for SSH to become available... ` でフリーズしてしまう
 
+~/.ssh/vagrant のファイルと、Vagrantファイルに記載のさくらクラウドの公開鍵のリソースIDが一致していない可能性があります。   
 
+OpenSSHに登録されている公開鍵、もしくはフィンガープリントを確認してください。
